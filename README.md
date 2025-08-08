@@ -2,6 +2,7 @@
 
 ## Tech Stack
 
--   React
--   Typescript
--   CSS
+- React
+- Typescript
+- CSS
+- Eslint/Prettier
